@@ -2,7 +2,7 @@
 
 A Streamlit web app that estimates a house price (in ₹ lakh) from its area and number of bedrooms, using a Linear Regression model built with scikit-learn.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://house-price-estimator-0883.streamlit.app/
 
 ## Features
 - Instant price estimate and price per sq ft
